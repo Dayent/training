@@ -3,12 +3,21 @@ import salutations from './01-salutations';
 import marche from './02-marche';
 import restaurant from './03-restaurant';
 import chemins from './04-chemins';
+import telephone from './05-telephone';
+import transport from './06-transport';
 
 /**
  * Liste des leçons, dans l'ordre du parcours.
  * Pour ajouter une leçon : créez un fichier dans ce dossier, puis ajoutez-le ici.
  */
-export const LESSONS: Lesson[] = [salutations, marche, restaurant, chemins];
+export const LESSONS: Lesson[] = [
+  salutations,
+  marche,
+  restaurant,
+  chemins,
+  telephone,
+  transport,
+];
 
 const LESSON_MAP = new Map<string, Lesson>(LESSONS.map((lesson) => [lesson.id, lesson]));
 
