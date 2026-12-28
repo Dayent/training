@@ -5,6 +5,8 @@ import restaurant from './03-restaurant';
 import chemins from './04-chemins';
 import telephone from './05-telephone';
 import transport from './06-transport';
+import sante from './07-sante';
+import social from './08-social';
 
 /**
  * Liste des leçons, dans l'ordre du parcours.
@@ -17,6 +19,8 @@ export const LESSONS: Lesson[] = [
   chemins,
   telephone,
   transport,
+  sante,
+  social,
 ];
 
 const LESSON_MAP = new Map<string, Lesson>(LESSONS.map((lesson) => [lesson.id, lesson]));
