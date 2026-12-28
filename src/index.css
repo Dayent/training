@@ -1,0 +1,4 @@
+/* Feuille de style principale : importer les trois parties dans l'ordre. */
+@import './styles/base.css';
+@import './styles/components.css';
+@import './styles/pages.css';
