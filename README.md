@@ -35,6 +35,20 @@ et les boutons d’action, vert pour la progression. Une frise indigo-or-vert ra
 kenté en haut des pages. Le thème clair (fond sable chaud) et le thème sombre (bleu nuit) sont
 disponibles depuis un bouton unique.
 
+## Captures d’écran
+
+Captures prises sur l’application en ligne, en affichage mobile et sur ordinateur.
+
+| Tableau de bord (mobile)                     | Leçons                                       | Leçon                                    |
+| -------------------------------------------- | -------------------------------------------- | ---------------------------------------- |
+| ![Tableau de bord](docs/capture-mobile.png)  | ![Liste des leçons](docs/capture-lecons.png) | ![Leçon](docs/capture-lecon.png)         |
+| **Expressions**                              | **Cartes mémo**                              | **Quiz**                                 |
+| ![Expressions](docs/capture-expressions.png) | ![Cartes mémo](docs/capture-cartes.png)      | ![Quiz](docs/capture-quiz.png)           |
+| **Réviser**                                  | **Progrès**                                  | **Thème sombre**                         |
+| ![Réviser](docs/capture-reviser.png)         | ![Progrès](docs/capture-progres.png)         | ![Thème sombre](docs/capture-sombre.png) |
+
+![Tableau de bord sur ordinateur](docs/capture-desktop.png)
+
 ## Fonctionnalités
 
 - **12 leçons complètes** réparties en trois niveaux : Débutant, Intermédiaire, Avancé.
