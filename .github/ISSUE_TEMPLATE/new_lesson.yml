@@ -1,0 +1,58 @@
+name: Nouvelle leçon ou nouvelle expression
+description: Proposer une leçon, un thème ou des expressions à ajouter
+title: '[Contenu] '
+labels: ['contenu']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci pour votre proposition ! Une leçon contient des objectifs, du vocabulaire, des phrases
+        utiles, un dialogue court, des points de prononciation et un quiz.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type de proposition
+      options:
+        - Nouvelle leçon complète
+        - Expressions à ajouter à une leçon existante
+        - Correction d’une traduction ou d’une aide de prononciation
+        - Nouveau thème
+    validations:
+      required: true
+  - type: input
+    id: theme
+    attributes:
+      label: Thème et niveau
+      placeholder: 'Ex. : Banque et argent, Débutant'
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: Contenu proposé
+      description: >
+        Donnez le vocabulaire (anglais, français, aide de prononciation) et les phrases utiles.
+        Pour une leçon complète, ajoutez aussi un dialogue court et des idées de questions de quiz.
+      placeholder: |
+        - Budget — Budget — « BEU-djit »
+        - How much does it cost? — Combien ça coûte ? — « haou match daz it kost »
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Remarques
+      description: Contexte, public visé, sources si besoin.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Vérifications
+      options:
+        - label: Les traductions françaises sont naturelles et correctes.
+          required: true
+        - label: L’anglais est de l’anglais américain courant.
+          required: true
+        - label: Je peux proposer une pull request pour ce contenu (facultatif).
+          required: false

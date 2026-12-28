@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question générale ou idée
+    url: https://github.com/Dayent/training/discussions
+    about: Utilisez les discussions pour les questions ouvertes (si elles sont activées).
+  - name: Signaler une faille de sécurité
+    url: https://github.com/Dayent/training/security/advisories/new
+    about: Ne publiez pas de détail de sécurité dans un ticket public.
