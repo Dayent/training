@@ -1,12 +1,14 @@
 import type { Lesson } from '../../types';
 import salutations from './01-salutations';
 import marche from './02-marche';
+import restaurant from './03-restaurant';
+import chemins from './04-chemins';
 
 /**
  * Liste des leçons, dans l'ordre du parcours.
  * Pour ajouter une leçon : créez un fichier dans ce dossier, puis ajoutez-le ici.
  */
-export const LESSONS: Lesson[] = [salutations, marche];
+export const LESSONS: Lesson[] = [salutations, marche, restaurant, chemins];
 
 const LESSON_MAP = new Map<string, Lesson>(LESSONS.map((lesson) => [lesson.id, lesson]));
 
